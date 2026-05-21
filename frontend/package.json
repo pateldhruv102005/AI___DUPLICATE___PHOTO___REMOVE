@@ -1,0 +1,44 @@
+{
+  "name": "duplicate-photo-remover",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "@csstools/normalize.css": "^12.1.1",
+    "axios": "^1.6.2",
+    "framer-motion": "^10.16.16",
+    "lucide-react": "^0.294.0",
+    "postcss-normalize": "^13.0.1",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-dropzone": "^14.2.3",
+    "react-scripts": "5.0.1",
+    "sanitize.css": "^13.0.0"
+  },
+  "scripts": {
+    "start": "cross-env NODE_OPTIONS=--max_old_space_size=4096 react-scripts start",
+    "build": "cross-env NODE_OPTIONS=--max_old_space_size=4096 react-scripts build",
+    "test": "cross-env NODE_OPTIONS=--max_old_space_size=4096 react-scripts test",
+    "eject": "react-scripts eject"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "proxy": "http://localhost:5000",
+  "devDependencies": {
+    "cross-env": "^10.1.0"
+  }
+}

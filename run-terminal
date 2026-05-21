@@ -1,0 +1,5 @@
+cd backend
+python app.python
+
+cd frontend
+npm start
